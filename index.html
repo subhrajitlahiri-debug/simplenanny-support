@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SimpleNanny Support & Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm, plain, trustworthy — a family app's paperwork done properly.
+IDEA: the clipboard a nanny hands parents at the end of the day.
+PICTURE: a drawn clipboard with the day's log: hours, miles, receipt.
+COLOUR and TYPE: warm white ground, deep teal ink-field, coral accent; Nunito titles, Inter body.
+LAYOUT: header band with title and clipboard, link row, then support and privacy as calm text.
+*/
+:root{color-scheme:light dark;--bg:light-dark(#fffdf9,#10201f);--ink:light-dark(#17302e,#e8f1ef);--soft:light-dark(#4a5f5c,#a9bdb9);--field:light-dark(#1f5f5a,#173f3b);--accent:#f26b4f;--line:light-dark(#e4e0d8,#2a3d3b);--card:light-dark(#ffffff,#162a28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+header{background:var(--field);color:#f3faf8}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+h1,h2,h3{font-family:Nunito,system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(34px,5vw,50px);font-weight:800}
+h2{font-size:30px;font-weight:800;margin-top:8px}
+h3{font-size:19px;font-weight:800;margin-top:28px}
+header p{color:#cfe5e1;max-width:46ch;font-size:17px;margin:0}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:8px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover,nav a:focus-visible{background:var(--line);outline:none}
+main section{max-width:70ch}
+p,li{color:var(--soft)}
+strong{color:var(--ink)}
+ul{padding-left:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:20px 0}
+.mail{font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;margin:16px 0;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--ink)}
+td{color:var(--soft)}
+.small{font-size:14px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+html{scroll-padding-top:72px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.fig{min-height:240px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--ink);font-weight:600}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.tick{animation:pop .5s ease-out both}.tick:nth-of-type(2){animation-delay:.15s}.tick:nth-of-type(3){animation-delay:.3s}@keyframes pop{from{opacity:0;transform:translateX(-6px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <h1>SimpleNanny support and privacy</h1>
+      <p>SimpleNanny lets nannies log hours, mileage, expenses and daily care notes, and lets parents see them in one place. This page explains how to get help and how we handle your information.</p>
+    </div>
+    <div class="fig" aria-hidden="true">
+      <svg viewBox="0 0 360 300" preserveAspectRatio="xMidYMid meet">
+        <ellipse cx="185" cy="284" rx="120" ry="10" fill="#000" opacity=".18"/>
+        <rect x="70" y="30" width="220" height="250" rx="16" fill="#c98a5a"/>
+        <rect x="70" y="30" width="220" height="250" rx="16" fill="none" stroke="#e7b48b" stroke-width="2"/>
+        <rect x="88" y="52" width="184" height="214" rx="6" fill="#fffdf9"/>
+        <rect x="140" y="18" width="80" height="30" rx="8" fill="#9aa6a4"/>
+        <rect x="150" y="24" width="60" height="8" rx="4" fill="#dfe6e4"/>
+        <text x="106" y="86" font-family="Nunito,sans-serif" font-weight="800" font-size="17" fill="#17302e">Today</text>
+        <g class="tick"><circle cx="114" cy="116" r="8" fill="#f26b4f"/><path d="M110 116l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/><text x="130" y="121" font-family="Inter,sans-serif" font-size="13" fill="#17302e">Hours</text><text x="254" y="121" text-anchor="end" font-family="Inter,sans-serif" font-size="13" fill="#4a5f5c">7:30–6:30</text></g>
+        <g class="tick"><circle cx="114" cy="150" r="8" fill="#f26b4f"/><path d="M110 150l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/><text x="130" y="155" font-family="Inter,sans-serif" font-size="13" fill="#17302e">Mileage</text><text x="254" y="155" text-anchor="end" font-family="Inter,sans-serif" font-size="13" fill="#4a5f5c">12 mi</text></g>
+        <g class="tick"><circle cx="114" cy="184" r="8" fill="#f26b4f"/><path d="M110 184l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/><text x="130" y="189" font-family="Inter,sans-serif" font-size="13" fill="#17302e">Receipt</text><text x="254" y="189" text-anchor="end" font-family="Inter,sans-serif" font-size="13" fill="#4a5f5c">$18.40</text></g>
+        <line x1="106" y1="214" x2="254" y2="214" stroke="#e4e0d8" stroke-width="2"/>
+        <line x1="106" y1="234" x2="220" y2="234" stroke="#e4e0d8" stroke-width="2"/>
+        <rect x="236" y="196" width="58" height="76" rx="4" fill="#fff" transform="rotate(8 265 234)" stroke="#d8d2c6"/>
+        <line x1="246" y1="214" x2="282" y2="219" stroke="#c7c0b3" stroke-width="2"/>
+        <line x1="245" y1="226" x2="276" y2="230" stroke="#c7c0b3" stroke-width="2"/>
+        <line x1="244" y1="238" x2="280" y2="243" stroke="#c7c0b3" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap"><a href="#support">Support</a><a href="#privacy">Privacy policy</a><a href="#terms">Subscription terms</a></div></nav>
+
+<main class="band">
+<div class="wrap">
+
+<section id="support">
+  <h2>Support</h2>
+  <p>Need help with SimpleNanny, found a problem, or want your account deleted? Email us and we will reply within two business days.</p>
+  <div class="card">
+    <p style="margin:0">Email: <a class="mail" href="mailto:evermark.trade@gmail.com">evermark.trade@gmail.com</a><br><span class="small">Please include the email you sign in with and what device you use.</span></p>
+  </div>
+  <h3>Common questions</h3>
+  <p><strong>Who pays?</strong> The family (the host) holds the subscription. Nannies use SimpleNanny at no cost once a family invites them.</p>
+  <p><strong>Can both parents and more than one nanny use it?</strong> Yes. A household can include both parents and one or more nannies. A nanny who works for two families can belong to both households.</p>
+  <p><strong>How do I log mileage?</strong> Take a photo of the car's odometer at the start and end of a trip. SimpleNanny reads the numbers and works out the miles.</p>
+  <p><strong>How do I add an expense?</strong> Take a photo of the receipt or upload a PDF. SimpleNanny reads the amount, and you can correct it before saving.</p>
+  <p><strong>How do I cancel?</strong> Open Settings on your iPhone, tap your name, then Subscriptions, and choose SimpleNanny.</p>
+  <p><strong>How do I delete my account?</strong> Use Delete Account in the app's settings, or email us. Deleting your account removes your logs, photos and reports from our servers.</p>
+</section>
+
+<section id="privacy">
+  <h2>Privacy policy</h2>
+  <p class="small">Effective November 26, 2026</p>
+  <p>SimpleNanny is published by Subhrajit Lahiri ("we"). This policy explains what information the app collects, why, and the choices you have.</p>
+
+  <h3>What we collect</h3>
+  <table class="stack">
+    <thead><tr><th>Information</th><th>Why we collect it</th></tr></thead>
+    <tbody>
+      <tr><td>Name and email address</td><td>To create your account, sign you in, and let a family invite a nanny.</td></tr>
+      <tr><td>Account ID and household membership</td><td>To connect parents and nannies in the same household and show each person the right records.</td></tr>
+      <tr><td>Photos and PDFs you add (receipts, odometer photos)</td><td>To read expense amounts and mileage, and to keep a copy for the family's records.</td></tr>
+      <tr><td>Hours, mileage and expense amounts</td><td>To show totals and reimbursement amounts to the family.</td></tr>
+      <tr><td>Daily care reports</td><td>Notes the nanny writes for the family, such as meals, naps and activities.</td></tr>
+      <tr><td>Subscription status</td><td>To know whether the household's subscription is active. Apple handles payment; we never see your card details.</td></tr>
+    </tbody>
+  </table>
+  <p>SimpleNanny does not use your location, does not use analytics or advertising tools, and does not track you across other apps or websites. We do not sell your information.</p>
+
+  <h3>Who can see your information</h3>
+  <p>Within a household, parents can see all entries and reports. A nanny can see the entries they created. People outside your household cannot see your data.</p>
+
+  <h3>Service providers</h3>
+  <p>We use a small number of providers to run the app, only for that purpose and under their own privacy and security commitments:</p>
+  <ul>
+    <li><strong>Cloud hosting provider</strong>, to store your account, logs and photos.</li>
+    <li><strong>Anthropic</strong>, whose AI reads receipt and odometer photos and returns the numbers. Images are sent only to process that request.</li>
+    <li><strong>Apple</strong>, to process subscription payments.</li>
+  </ul>
+
+  <h3>Information about children</h3>
+  <p>SimpleNanny is meant for adults: parents and caregivers. It is not directed at children, and children should not create accounts. Care reports may mention a child, such as what they ate or when they napped; that information is visible only to the child's household.</p>
+
+  <h3>How long we keep it</h3>
+  <p>We keep your information while your account is active. When you delete your account, we delete your data from our servers within 30 days, except where the law requires us to keep it longer.</p>
+
+  <h3>Your choices</h3>
+  <p>You can view and correct your entries in the app, delete individual entries, or delete your whole account at any time. You can also email us to ask for a copy of your data or to have it deleted.</p>
+
+  <h3>Security</h3>
+  <p>Data is sent over encrypted connections and stored with access limited to your household. No system is perfectly secure, but we work to protect your information.</p>
+
+  <h3>Changes</h3>
+  <p>If we change this policy, we will update the date above and, for important changes, tell you in the app.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about privacy: <span class="mail">evermark.trade@gmail.com</span></p>
+</section>
+
+<section id="terms">
+  <h2>Subscription terms</h2>
+  <p>SimpleNanny is free for the first 2 weeks, then $3.99 per month, paid by the family account. Payment is charged to your Apple Account when you confirm the purchase. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel it in your Apple Account settings. SimpleNanny is licensed under Apple's standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">End User License Agreement</a>.</p>
+</section>
+
+</div>
+</main>
+<footer class="band"><div class="wrap">© 2026 Subhrajit Lahiri · SimpleNanny</div></footer>
+</body>
+</html>
